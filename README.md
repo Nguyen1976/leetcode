@@ -288,6 +288,7 @@ Feel free to explore, learn, and contribute!
 | [0049-group-anagrams](https://github.com/Nguyen1976/leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0067-add-binary](https://github.com/Nguyen1976/leetcode/tree/master/0067-add-binary) |
 | [0079-word-search](https://github.com/Nguyen1976/leetcode/tree/master/0079-word-search) |
+| [0125-valid-palindrome](https://github.com/Nguyen1976/leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/Nguyen1976/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/Nguyen1976/leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/Nguyen1976/leetcode/tree/main/0344-reverse-string/) | Easy |
@@ -825,6 +826,7 @@ Feel free to explore, learn, and contribute!
 | [0027-remove-element](https://github.com/Nguyen1976/leetcode/tree/main/0027-remove-element/) | Easy |
 | [0061-rotate-list](https://github.com/Nguyen1976/leetcode/tree/main/0061-rotate-list/) | Medium |
 | [0075-sort-colors](https://github.com/Nguyen1976/leetcode/tree/main/0075-sort-colors/) | Medium |
+| [0125-valid-palindrome](https://github.com/Nguyen1976/leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0189-rotate-array](https://github.com/Nguyen1976/leetcode/tree/main/0189-rotate-array/) | Medium |
 | [0344-reverse-string](https://github.com/Nguyen1976/leetcode/tree/main/0344-reverse-string/) | Easy |
 | [0696-count-binary-substrings](https://github.com/Nguyen1976/leetcode/tree/master/0696-count-binary-substrings) |
